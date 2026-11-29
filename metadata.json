@@ -1,0 +1,6 @@
+{
+  "name": "Trade with Ananya",
+  "description": "Join Ananya's Telegram trading community for Quotex VIP setup observations, market insights, and risk-first trading discipline. Educational content only. 18+.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
