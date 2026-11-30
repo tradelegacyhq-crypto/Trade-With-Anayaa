@@ -4,7 +4,7 @@ export const COMMUNITY_CONFIG = {
   subscriberCount: '11,270',
   contactHandle: '@AnanyaWings',
   contactUrl: 'https://t.me/AnanyaWings',
-  telegramUrl: 'https://t.me/+pWjhZJzIjgMxOGY9',
+  telegramUrl: 'https://t.me/+dWN8wf6o_Lw0Y2Rl',
   metaPixelId: '2244006039852205',
   year: 2026,
   images: {
