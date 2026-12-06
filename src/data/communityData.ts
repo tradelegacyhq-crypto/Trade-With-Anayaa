@@ -1,14 +1,14 @@
 export const COMMUNITY_CONFIG = {
-  brandName: 'Trade With Ananya',
-  hostName: 'Ananya',
-  subscriberCount: '11,270',
-  contactHandle: '@AnanyaWings',
-  contactUrl: 'https://t.me/AnanyaWings',
-  telegramUrl: 'https://t.me/+dWN8wf6o_Lw0Y2Rl',
+  brandName: 'Boss Trading',
+  hostName: 'Boss Trading',
+  subscriberCount: '25,846',
+  contactHandle: '@BossTrading',
+  contactUrl: 'https://t.me/+Q2aVCZwAm7Y4NDhi',
+  telegramUrl: 'https://t.me/+Q2aVCZwAm7Y4NDhi',
   metaPixelId: '2244006039852205',
   year: 2026,
   images: {
-    hostPortrait: '/src/assets/images/ananya_original.jpg',
+    hostPortrait: '/assets/aistudio/1c14603d-6388-47c8-9321-c0a30041f6f7_e385fa80.jpg',
   },
 } as const;
 
@@ -37,7 +37,7 @@ export const LEGAL_DOCUMENTS: Record<LegalDocKey, LegalDocument> = {
       },
       {
         heading: '2. External Links (Telegram)',
-        body: 'When you choose to click "Join Channel" or the Telegram contact handle, you are redirected to Telegram. Any activity inside Telegram is governed exclusively by Telegram’s own Privacy Policy and Terms of Service.',
+        body: 'When you choose to click "Join Channel", you are redirected to Telegram. Any activity inside Telegram is governed exclusively by Telegram’s own Privacy Policy and Terms of Service.',
       },
       {
         heading: '3. Cookies & Preferences',
@@ -51,7 +51,7 @@ export const LEGAL_DOCUMENTS: Record<LegalDocKey, LegalDocument> = {
     sections: [
       {
         heading: '1. Adults 18+ Only',
-        body: 'This website and the Trade With Ananya Telegram community are strictly intended for adults aged 18 and older who are legally permitted to access trading-related educational content in their jurisdiction.',
+        body: 'This website and the Boss Trading Telegram community are strictly intended for adults aged 18 and older who are legally permitted to access trading-related educational content in their jurisdiction.',
       },
       {
         heading: '2. Informational Purpose Only',
@@ -59,7 +59,7 @@ export const LEGAL_DOCUMENTS: Record<LegalDocKey, LegalDocument> = {
       },
       {
         heading: '3. Independent Community',
-        body: 'Trade With Ananya is an independent community hosted by Ananya and is not affiliated with, sponsored by, or endorsed by Quotex, Telegram, or Meta Platforms, Inc.',
+        body: 'Boss Trading is an independent educational community and is not affiliated with, sponsored by, or endorsed by Quotex, Telegram, or Meta Platforms, Inc.',
       },
     ],
   },

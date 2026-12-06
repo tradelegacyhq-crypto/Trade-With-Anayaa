@@ -25,10 +25,10 @@ export default function App() {
           <div className="mx-auto h-28 w-28 overflow-hidden rounded-full border-2 border-white/15 bg-[#1E242C] sm:h-32 sm:w-32">
             <ResilientImage
               src={COMMUNITY_CONFIG.images.hostPortrait}
-              alt="Ananya, host of the Trade With Ananya Telegram community"
+              alt="Boss Trading Telegram community host"
               fallbackTitle={COMMUNITY_CONFIG.hostName}
               fallbackSubtitle="Channel Host"
-              className="h-full w-full object-cover object-[50%_18%]"
+              className="h-full w-full object-cover object-[52%_24%]"
             />
           </div>
 

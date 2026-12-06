@@ -12,7 +12,7 @@ export function trackTelegramJoin(placement: string): void {
   try {
     if (typeof window !== 'undefined' && typeof window.fbq === 'function') {
       window.fbq('track', 'Lead', {
-        content_name: 'Trade with Ananya Telegram',
+        content_name: 'Boss Trading Telegram',
         content_category: placement,
       });
     }
