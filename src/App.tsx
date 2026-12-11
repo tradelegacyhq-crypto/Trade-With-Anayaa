@@ -25,10 +25,10 @@ export default function App() {
           <div className="mx-auto h-28 w-28 overflow-hidden rounded-full border-2 border-white/15 bg-[#1E242C] sm:h-32 sm:w-32">
             <ResilientImage
               src={COMMUNITY_CONFIG.images.hostPortrait}
-              alt="Boss Trading Telegram community host"
+              alt="Ananya, host of the Trade With Ananya Telegram community"
               fallbackTitle={COMMUNITY_CONFIG.hostName}
               fallbackSubtitle="Channel Host"
-              className="h-full w-full object-cover object-[52%_24%]"
+              className="h-full w-full object-cover object-center"
             />
           </div>
 
@@ -83,7 +83,7 @@ export default function App() {
               <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
             </a>
             <p className="mt-3 text-xs text-[#8D97A5]">
-              Direct official invite · Free to view · Read risk notice below
+              Direct official invite · Educational purposes only · 18+
             </p>
           </div>
         </section>

@@ -1,21 +1,21 @@
 export const COMMUNITY_CONFIG = {
-  brandName: 'Boss Trading',
-  hostName: 'Boss Trading',
-  subscriberCount: '25,846',
-  contactHandle: '@BossTrading',
-  contactUrl: 'https://t.me/+Q2aVCZwAm7Y4NDhi',
-  telegramUrl: 'https://t.me/+Q2aVCZwAm7Y4NDhi',
+  brandName: 'Trade With Ananya',
+  hostName: 'Ananya',
+  subscriberCount: '11,355',
+  contactHandle: '@AnanyaWings',
+  contactUrl: 'https://t.me/AnanyaWings',
+  telegramUrl: 'https://t.me/+cwdpCqE6DrowOGI9',
   metaPixelId: '2244006039852205',
   year: 2026,
   images: {
-    hostPortrait: '/assets/aistudio/1c14603d-6388-47c8-9321-c0a30041f6f7_e385fa80.jpg',
+    hostPortrait: '/src/assets/images/ananya_channel_avatar.jpg',
   },
 } as const;
 
 export const CHANNEL_HIGHLIGHTS: string[] = [
-  'Structured market setups & genuine chart observations',
+  'Pure, structured market setups & genuine chart observations',
   '4+ years of hands-on market & price action experience',
-  'Risk-first discipline — educational updates only, no hype',
+  'Educational purposes only — risk-first discipline, no hype',
 ];
 
 export type LegalDocKey = 'privacy' | 'terms' | 'risk';
@@ -29,7 +29,7 @@ export interface LegalDocument {
 export const LEGAL_DOCUMENTS: Record<LegalDocKey, LegalDocument> = {
   privacy: {
     title: 'Privacy Policy',
-    updated: 'Updated November 2026',
+    updated: 'Updated December 2026',
     sections: [
       {
         heading: '1. Data Collection',
@@ -47,11 +47,11 @@ export const LEGAL_DOCUMENTS: Record<LegalDocKey, LegalDocument> = {
   },
   terms: {
     title: 'Terms of Use',
-    updated: 'Updated November 2026',
+    updated: 'Updated December 2026',
     sections: [
       {
         heading: '1. Adults 18+ Only',
-        body: 'This website and the Boss Trading Telegram community are strictly intended for adults aged 18 and older who are legally permitted to access trading-related educational content in their jurisdiction.',
+        body: 'This website and the Trade With Ananya Telegram community are strictly intended for adults aged 18 and older who are legally permitted to access trading-related educational content in their jurisdiction.',
       },
       {
         heading: '2. Informational Purpose Only',
@@ -59,13 +59,13 @@ export const LEGAL_DOCUMENTS: Record<LegalDocKey, LegalDocument> = {
       },
       {
         heading: '3. Independent Community',
-        body: 'Boss Trading is an independent educational community and is not affiliated with, sponsored by, or endorsed by Quotex, Telegram, or Meta Platforms, Inc.',
+        body: 'Trade With Ananya is an independent educational community hosted by Ananya and is not affiliated with, sponsored by, or endorsed by Quotex, Telegram, or Meta Platforms, Inc.',
       },
     ],
   },
   risk: {
     title: 'Full Risk Disclosure',
-    updated: 'Updated November 2026',
+    updated: 'Updated December 2026',
     sections: [
       {
         heading: '1. High Risk of Loss',
