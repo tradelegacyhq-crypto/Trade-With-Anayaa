@@ -5,7 +5,7 @@ export const COMMUNITY_CONFIG = {
   contactHandle: '@AnanyaWings',
   contactUrl: 'https://t.me/AnanyaWings',
   telegramUrl: 'https://t.me/+cwdpCqE6DrowOGI9',
-  metaPixelId: '2244006039852205',
+  metaPixelId: '2272719443585642',
   year: 2026,
   images: {
     hostPortrait: '/src/assets/images/ananya_channel_avatar.jpg',
